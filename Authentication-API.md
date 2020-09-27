@@ -1,77 +1,65 @@
-# Register
-
-POST URL - /auth/register
-<br>
-PARAMS
-<div>
-{
-  "name": "MASAI School",<br>
-  "email": "hello@masai.com"<br>
-  "password": "secret",<br>
-  "username": "masai-school",<br>
-  "mobile": "9876543210",<br>
-  "description": "A Transformation in education!" <br>
+## Register
+<p>POST URL - <code>/auth/register</code><br>
+PARAMS</p>
+<pre><code>{
+  "name": "MASAI School",
+  "email": "hello@masai.com"
+  "password": "secret",
+  "username": "masai-school",
+  "mobile": "9876543210",
+  "description": "A Transformation in education!" 
 }
-<div>
-RESPONSE
-<div>
-Success (Status Code - 200)
-<div>
-{
-  "error": false,<br>
-  "message": "Registration Success"<br>
+</code></pre>
+<p>RESPONSE<br>
+Success (Status Code - <code>200</code>)</p>
+<pre><code>{
+  "error": false,
+  "message": "Registration Success"
 }
-<div>
-Failure (Status Code - 200)
-<div>
-{
-  "error": true,<br>
-  "message": "Registration failed, user already exists"<br>
+</code></pre>
+<p>Failure (Status Code - <code>200</code>)</p>
+<pre><code>{
+  "error": true,
+  "message": "Registration failed, user already exists"
 }
-<div>
-Login
-<div>
-POST URL - /auth/login
-<div>
-PARAMS
-<div>
-{
-  "password": "secret",<br>
-  "username": "masai-school"<br>
+</code></pre>
+<h3>
+<a id="user-content-login" class="anchor" href="#login" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Login</h3>
+<p>POST URL - <code>/auth/login</code><br>
+PARAMS</p>
+<pre><code>{
+  "password": "secret",
+  "username": "masai-school"
 }
-<div>
-RESPONSE
-<div>
-Success (Status Code - 200)
-<div>
-{
-  "error": false,<br>
-  "token": "cc4a5ce1b3df48aec5d22d1f16b894a0b894eccc"<br>
+</code></pre>
+<p>RESPONSE<br>
+Success (Status Code - <code>200</code>)</p>
+<pre><code>{
+  "error": false,
+  "token": "cc4a5ce1b3df48aec5d22d1f16b894a0b894eccc"
 }
-<div>
-Failure (Status Code - 401)
-<div>
-{
-  "error": true,<br>
-  "message": "Invalid login creadentials"<br>
+</code></pre>
+<p>Failure (Status Code - <code>401</code>)</p>
+<pre><code>{
+  "error": true,
+  "message": "Invalid login creadentials"
 }
-<div>
-Profile
-<div>
-GET URL - /user/<username><br>
-Requried Headers - Authorization: Bearer <user token><br>
-Success (Status Code - 200)
-<div>
-{
-  "name": "MASAI School",<br>
-  "email": "hello@masai.com",<br>
-  "username": "masai-school",<br>
-  "mobile": "9876543210",<br>
-  "description": "A Transformation in education!" <br>
+</code></pre>
+<h3>
+<a id="user-content-profile" class="anchor" href="#profile" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Profile</h3>
+<p>GET URL - <code>/user/&lt;username&gt;</code><br>
+Requried Headers - <code>Authorization:  Bearer &lt;user token&gt;</code><br>
+Success (Status Code - <code>200</code>)</p>
+<pre><code>{
+  "name": "MASAI School",
+  "email": "hello@masai.com",
+  "username": "masai-school",
+  "mobile": "9876543210",
+  "description": "A Transformation in education!" 
 }
-<p>
-Error (Status Code - 401)
-<div>
-{
-  "message" : "Invalid token for the user"<br>
+</code></pre>
+<p>Error (Status Code - <code>401</code>)</p>
+<pre><code>{
+  "message" : "Invalid token for the user"
 }
+</code></pre>
